@@ -1,0 +1,428 @@
+{
+    "summary": {
+        "num_errors": 0,
+        "num_failures": 0,
+        "num_skips": 0,
+        "num_tests": 4
+    },
+    "tests": [
+        {
+            "data": {
+                "inputs": {
+                    "filter|alpha_only": true,
+                    "filter|remove_stop": true,
+                    "input": {
+                        "id": "aa1da1f27c08565a",
+                        "src": "hda"
+                    },
+                    "method|method_select": "sentence",
+                    "min_count": "1",
+                    "term_type": "lemma"
+                },
+                "job": {
+                    "command_line": "python '/Users/suderman/Workspaces/JHU/NLP/tools/galaxy_tools_cooccurrence/cooccurrence.py' --input '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/files/c/0/7/dataset_c07b16c8-0383-4f20-acd4-0f5090caa0ba.dat' --pairs '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/2/outputs/dataset_be3f6be5-ac7c-4383-992e-1508a8512970.dat' --method 'sentence' --remove-stop --alpha-only  --min-count '1' --term-type 'lemma'",
+                    "command_version": "",
+                    "copied_from_job_id": null,
+                    "create_time": "2026-03-23T15:42:28.366233",
+                    "dependencies": [],
+                    "exit_code": 0,
+                    "external_id": "61912",
+                    "galaxy_version": "25.1",
+                    "handler": null,
+                    "history_id": "aa1da1f27c08565a",
+                    "id": "2d057aaacdb874a7",
+                    "inputs": {
+                        "input": {
+                            "id": "aa1da1f27c08565a",
+                            "src": "hda",
+                            "uuid": "c07b16c8-0383-4f20-acd4-0f5090caa0ba"
+                        }
+                    },
+                    "job_messages": [],
+                    "job_metrics": [
+                        {
+                            "name": "galaxy_slots",
+                            "plugin": "core",
+                            "raw_value": "1.0000000",
+                            "title": "Cores Allocated",
+                            "value": "1"
+                        },
+                        {
+                            "name": "start_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280549.0000000",
+                            "title": "Job Start Time",
+                            "value": "2026-03-23 11:42:29"
+                        },
+                        {
+                            "name": "end_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280553.0000000",
+                            "title": "Job End Time",
+                            "value": "2026-03-23 11:42:33"
+                        },
+                        {
+                            "name": "runtime_seconds",
+                            "plugin": "core",
+                            "raw_value": "4.0000000",
+                            "title": "Job Runtime (Wall Clock)",
+                            "value": "4 seconds"
+                        }
+                    ],
+                    "job_runner_name": null,
+                    "job_stderr": "",
+                    "job_stdout": "",
+                    "model_class": "Job",
+                    "output_collections": {},
+                    "outputs": {
+                        "pairs_output": {
+                            "id": "2d057aaacdb874a7",
+                            "src": "hda",
+                            "uuid": "be3f6be5-ac7c-4383-992e-1508a8512970"
+                        }
+                    },
+                    "params": {
+                        "__input_ext": "\"input\"",
+                        "chromInfo": "\"/Users/suderman/Workspaces/JHU/galaxy/tool-data/shared/ucsc/chrom/?.len\"",
+                        "dbkey": "\"?\"",
+                        "filter": "{\"alpha_only\": true, \"entities_only\": false, \"pos_tags\": null, \"remove_stop\": true, \"stopword_file\": null}",
+                        "matrix_output_flag": "false",
+                        "method": "{\"__current_case__\": 0, \"method_select\": \"sentence\"}",
+                        "min_count": "\"1\"",
+                        "term_type": "\"lemma\""
+                    },
+                    "state": "ok",
+                    "stderr": "",
+                    "stdout": "Detected input format: spacy\nFound 36 unique co-occurrence pairs\nTotal co-occurrences: 36\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/2/outputs/dataset_be3f6be5-ac7c-4383-992e-1508a8512970.dat\n",
+                    "tool_id": "cooccurrence_analysis",
+                    "tool_stderr": "",
+                    "tool_stdout": "Detected input format: spacy\nFound 36 unique co-occurrence pairs\nTotal co-occurrences: 36\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/2/outputs/dataset_be3f6be5-ac7c-4383-992e-1508a8512970.dat\n",
+                    "update_time": "2026-03-23T15:42:33.058730",
+                    "user_email": "planemo@galaxyproject.org",
+                    "user_id": "aa1da1f27c08565a"
+                },
+                "status": "success",
+                "test_index": 0,
+                "time_seconds": 13.170283079147339,
+                "tool_id": "cooccurrence_analysis",
+                "tool_version": "1.0.0+galaxy0"
+            },
+            "has_data": true,
+            "id": "cooccurrence_analysis-0"
+        },
+        {
+            "data": {
+                "inputs": {
+                    "filter|alpha_only": true,
+                    "filter|remove_stop": true,
+                    "input": {
+                        "id": "ca6868fc2b9b9ebe",
+                        "src": "hda"
+                    },
+                    "method|method_select": "window",
+                    "method|window_size": "3",
+                    "min_count": "1",
+                    "term_type": "lemma"
+                },
+                "job": {
+                    "command_line": "python '/Users/suderman/Workspaces/JHU/NLP/tools/galaxy_tools_cooccurrence/cooccurrence.py' --input '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/files/5/5/5/dataset_55553ee1-2b12-442c-aaa4-e34c18759958.dat' --pairs '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/4/outputs/dataset_dbc227cb-1f34-44d1-bbdc-95c901bf94a2.dat' --method 'window' --window-size '3' --remove-stop --alpha-only  --min-count '1' --term-type 'lemma'",
+                    "command_version": "",
+                    "copied_from_job_id": null,
+                    "create_time": "2026-03-23T15:42:37.524499",
+                    "dependencies": [],
+                    "exit_code": 0,
+                    "external_id": "61937",
+                    "galaxy_version": "25.1",
+                    "handler": null,
+                    "history_id": "2d057aaacdb874a7",
+                    "id": "65f3a0c273617a4b",
+                    "inputs": {
+                        "input": {
+                            "id": "ca6868fc2b9b9ebe",
+                            "src": "hda",
+                            "uuid": "55553ee1-2b12-442c-aaa4-e34c18759958"
+                        }
+                    },
+                    "job_messages": [],
+                    "job_metrics": [
+                        {
+                            "name": "galaxy_slots",
+                            "plugin": "core",
+                            "raw_value": "1.0000000",
+                            "title": "Cores Allocated",
+                            "value": "1"
+                        },
+                        {
+                            "name": "start_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280558.0000000",
+                            "title": "Job Start Time",
+                            "value": "2026-03-23 11:42:38"
+                        },
+                        {
+                            "name": "end_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280562.0000000",
+                            "title": "Job End Time",
+                            "value": "2026-03-23 11:42:42"
+                        },
+                        {
+                            "name": "runtime_seconds",
+                            "plugin": "core",
+                            "raw_value": "4.0000000",
+                            "title": "Job Runtime (Wall Clock)",
+                            "value": "4 seconds"
+                        }
+                    ],
+                    "job_runner_name": null,
+                    "job_stderr": "",
+                    "job_stdout": "",
+                    "model_class": "Job",
+                    "output_collections": {},
+                    "outputs": {
+                        "pairs_output": {
+                            "id": "65f3a0c273617a4b",
+                            "src": "hda",
+                            "uuid": "dbc227cb-1f34-44d1-bbdc-95c901bf94a2"
+                        }
+                    },
+                    "params": {
+                        "__input_ext": "\"input\"",
+                        "chromInfo": "\"/Users/suderman/Workspaces/JHU/galaxy/tool-data/shared/ucsc/chrom/?.len\"",
+                        "dbkey": "\"?\"",
+                        "filter": "{\"alpha_only\": true, \"entities_only\": false, \"pos_tags\": null, \"remove_stop\": true, \"stopword_file\": null}",
+                        "matrix_output_flag": "false",
+                        "method": "{\"__current_case__\": 1, \"method_select\": \"window\", \"window_size\": \"3\"}",
+                        "min_count": "\"1\"",
+                        "term_type": "\"lemma\""
+                    },
+                    "state": "ok",
+                    "stderr": "",
+                    "stdout": "Detected input format: spacy\nFound 17 unique co-occurrence pairs\nTotal co-occurrences: 25\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/4/outputs/dataset_dbc227cb-1f34-44d1-bbdc-95c901bf94a2.dat\n",
+                    "tool_id": "cooccurrence_analysis",
+                    "tool_stderr": "",
+                    "tool_stdout": "Detected input format: spacy\nFound 17 unique co-occurrence pairs\nTotal co-occurrences: 25\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/4/outputs/dataset_dbc227cb-1f34-44d1-bbdc-95c901bf94a2.dat\n",
+                    "update_time": "2026-03-23T15:42:42.260594",
+                    "user_email": "planemo@galaxyproject.org",
+                    "user_id": "aa1da1f27c08565a"
+                },
+                "status": "success",
+                "test_index": 1,
+                "time_seconds": 9.063376188278198,
+                "tool_id": "cooccurrence_analysis",
+                "tool_version": "1.0.0+galaxy0"
+            },
+            "has_data": true,
+            "id": "cooccurrence_analysis-1"
+        },
+        {
+            "data": {
+                "inputs": {
+                    "filter|alpha_only": true,
+                    "filter|remove_stop": false,
+                    "input": {
+                        "id": "7f31aabfeaaa663b",
+                        "src": "hda"
+                    },
+                    "method|method_select": "sentence",
+                    "min_count": "1",
+                    "term_type": "lemma"
+                },
+                "job": {
+                    "command_line": "python '/Users/suderman/Workspaces/JHU/NLP/tools/galaxy_tools_cooccurrence/cooccurrence.py' --input '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/files/5/2/8/dataset_5288e24b-1b68-4ea3-9dac-4f5dba8f2720.dat' --pairs '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/6/outputs/dataset_597ca65b-0c1b-457b-93f4-7239ca164862.dat' --method 'sentence'  --alpha-only  --min-count '1' --term-type 'lemma'",
+                    "command_version": "",
+                    "copied_from_job_id": null,
+                    "create_time": "2026-03-23T15:42:46.621936",
+                    "dependencies": [],
+                    "exit_code": 0,
+                    "external_id": "61962",
+                    "galaxy_version": "25.1",
+                    "handler": null,
+                    "history_id": "ca6868fc2b9b9ebe",
+                    "id": "31f5d0c0c787f9bf",
+                    "inputs": {
+                        "input": {
+                            "id": "7f31aabfeaaa663b",
+                            "src": "hda",
+                            "uuid": "5288e24b-1b68-4ea3-9dac-4f5dba8f2720"
+                        }
+                    },
+                    "job_messages": [],
+                    "job_metrics": [
+                        {
+                            "name": "galaxy_slots",
+                            "plugin": "core",
+                            "raw_value": "1.0000000",
+                            "title": "Cores Allocated",
+                            "value": "1"
+                        },
+                        {
+                            "name": "start_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280567.0000000",
+                            "title": "Job Start Time",
+                            "value": "2026-03-23 11:42:47"
+                        },
+                        {
+                            "name": "end_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280571.0000000",
+                            "title": "Job End Time",
+                            "value": "2026-03-23 11:42:51"
+                        },
+                        {
+                            "name": "runtime_seconds",
+                            "plugin": "core",
+                            "raw_value": "4.0000000",
+                            "title": "Job Runtime (Wall Clock)",
+                            "value": "4 seconds"
+                        }
+                    ],
+                    "job_runner_name": null,
+                    "job_stderr": "",
+                    "job_stdout": "",
+                    "model_class": "Job",
+                    "output_collections": {},
+                    "outputs": {
+                        "pairs_output": {
+                            "id": "31f5d0c0c787f9bf",
+                            "src": "hda",
+                            "uuid": "597ca65b-0c1b-457b-93f4-7239ca164862"
+                        }
+                    },
+                    "params": {
+                        "__input_ext": "\"input\"",
+                        "chromInfo": "\"/Users/suderman/Workspaces/JHU/galaxy/tool-data/shared/ucsc/chrom/?.len\"",
+                        "dbkey": "\"?\"",
+                        "filter": "{\"alpha_only\": true, \"entities_only\": false, \"pos_tags\": null, \"remove_stop\": false, \"stopword_file\": null}",
+                        "matrix_output_flag": "false",
+                        "method": "{\"__current_case__\": 0, \"method_select\": \"sentence\"}",
+                        "min_count": "\"1\"",
+                        "term_type": "\"lemma\""
+                    },
+                    "state": "ok",
+                    "stderr": "",
+                    "stdout": "Detected input format: stanza\nFound 91 unique co-occurrence pairs\nTotal co-occurrences: 91\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/6/outputs/dataset_597ca65b-0c1b-457b-93f4-7239ca164862.dat\n",
+                    "tool_id": "cooccurrence_analysis",
+                    "tool_stderr": "",
+                    "tool_stdout": "Detected input format: stanza\nFound 91 unique co-occurrence pairs\nTotal co-occurrences: 91\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/6/outputs/dataset_597ca65b-0c1b-457b-93f4-7239ca164862.dat\n",
+                    "update_time": "2026-03-23T15:42:51.379869",
+                    "user_email": "planemo@galaxyproject.org",
+                    "user_id": "aa1da1f27c08565a"
+                },
+                "status": "success",
+                "test_index": 2,
+                "time_seconds": 9.052680015563965,
+                "tool_id": "cooccurrence_analysis",
+                "tool_version": "1.0.0+galaxy0"
+            },
+            "has_data": true,
+            "id": "cooccurrence_analysis-2"
+        },
+        {
+            "data": {
+                "inputs": {
+                    "filter|alpha_only": true,
+                    "filter|remove_stop": false,
+                    "input": {
+                        "id": "096e5720716b94f1",
+                        "src": "hda"
+                    },
+                    "method|method_select": "dependency",
+                    "min_count": "1",
+                    "term_type": "lemma"
+                },
+                "job": {
+                    "command_line": "python '/Users/suderman/Workspaces/JHU/NLP/tools/galaxy_tools_cooccurrence/cooccurrence.py' --input '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/files/3/3/3/dataset_333d7748-8266-49da-99ba-a8add1f89da4.dat' --pairs '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/8/outputs/dataset_8e1a804f-7b76-4f17-ae6b-b56a519b430d.dat' --method 'dependency'  --alpha-only  --min-count '1' --term-type 'lemma'",
+                    "command_version": "",
+                    "copied_from_job_id": null,
+                    "create_time": "2026-03-23T15:42:55.782578",
+                    "dependencies": [],
+                    "exit_code": 0,
+                    "external_id": "61987",
+                    "galaxy_version": "25.1",
+                    "handler": null,
+                    "history_id": "65f3a0c273617a4b",
+                    "id": "1a253fe1d4ce8556",
+                    "inputs": {
+                        "input": {
+                            "id": "096e5720716b94f1",
+                            "src": "hda",
+                            "uuid": "333d7748-8266-49da-99ba-a8add1f89da4"
+                        }
+                    },
+                    "job_messages": [],
+                    "job_metrics": [
+                        {
+                            "name": "galaxy_slots",
+                            "plugin": "core",
+                            "raw_value": "1.0000000",
+                            "title": "Cores Allocated",
+                            "value": "1"
+                        },
+                        {
+                            "name": "start_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280576.0000000",
+                            "title": "Job Start Time",
+                            "value": "2026-03-23 11:42:56"
+                        },
+                        {
+                            "name": "end_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774280580.0000000",
+                            "title": "Job End Time",
+                            "value": "2026-03-23 11:43:00"
+                        },
+                        {
+                            "name": "runtime_seconds",
+                            "plugin": "core",
+                            "raw_value": "4.0000000",
+                            "title": "Job Runtime (Wall Clock)",
+                            "value": "4 seconds"
+                        }
+                    ],
+                    "job_runner_name": null,
+                    "job_stderr": "",
+                    "job_stdout": "",
+                    "model_class": "Job",
+                    "output_collections": {},
+                    "outputs": {
+                        "pairs_output": {
+                            "id": "1a253fe1d4ce8556",
+                            "src": "hda",
+                            "uuid": "8e1a804f-7b76-4f17-ae6b-b56a519b430d"
+                        }
+                    },
+                    "params": {
+                        "__input_ext": "\"input\"",
+                        "chromInfo": "\"/Users/suderman/Workspaces/JHU/galaxy/tool-data/shared/ucsc/chrom/?.len\"",
+                        "dbkey": "\"?\"",
+                        "filter": "{\"alpha_only\": true, \"entities_only\": false, \"pos_tags\": null, \"remove_stop\": false, \"stopword_file\": null}",
+                        "matrix_output_flag": "false",
+                        "method": "{\"__current_case__\": 2, \"method_select\": \"dependency\"}",
+                        "min_count": "\"1\"",
+                        "term_type": "\"lemma\""
+                    },
+                    "state": "ok",
+                    "stderr": "",
+                    "stdout": "Detected input format: spacy\nFound 14 unique co-occurrence pairs\nTotal co-occurrences: 15\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/8/outputs/dataset_8e1a804f-7b76-4f17-ae6b-b56a519b430d.dat\n",
+                    "tool_id": "cooccurrence_analysis",
+                    "tool_stderr": "",
+                    "tool_stdout": "Detected input format: spacy\nFound 14 unique co-occurrence pairs\nTotal co-occurrences: 15\nWrote pair list to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpcir88yh4/job_working_directory/000/8/outputs/dataset_8e1a804f-7b76-4f17-ae6b-b56a519b430d.dat\n",
+                    "update_time": "2026-03-23T15:43:00.765685",
+                    "user_email": "planemo@galaxyproject.org",
+                    "user_id": "aa1da1f27c08565a"
+                },
+                "status": "success",
+                "test_index": 3,
+                "time_seconds": 9.39707899093628,
+                "tool_id": "cooccurrence_analysis",
+                "tool_version": "1.0.0+galaxy0"
+            },
+            "has_data": true,
+            "id": "cooccurrence_analysis-3"
+        }
+    ],
+    "version": "0.1"
+}
